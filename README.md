@@ -1,6 +1,6 @@
 # SkyCasino
 
-A client-side Fabric mod for Minecraft **26.2** that turns two Hypixel SkyBlock
+A client-side Fabric mod for Minecraft **26.3** that turns two Hypixel SkyBlock
 moments into animations:
 
 - **Archfiend Dice** rolls become a pixel-art **slot machine**
@@ -12,8 +12,8 @@ result — and if no result arrives, no reward is ever shown.
 
 Either half can be switched off in settings.
 
+**Discord:** https://discord.gg/dJv5Ryn8zU
 
-# Discord: https://discord.gg/dJv5Ryn8zU
 ---
 
 ## Download
@@ -25,10 +25,10 @@ repository.
 
 ### Installing
 
-1. Install [Fabric Loader](https://fabricmc.net/use/installer) 0.19.5+ for
-   Minecraft 26.2.
-2. Drop **`skycasino-1.1.0.jar`** and
-   [Fabric API](https://modrinth.com/mod/fabric-api) (`0.161.0+26.2` or later)
+1. Install [Fabric Loader](https://fabricmc.net/use/installer) 0.20.1+ for
+   Minecraft 26.3.
+2. Drop **`skycasino-1.2.0.jar`** and
+   [Fabric API](https://modrinth.com/mod/fabric-api) (`0.169.4+26.3` or later)
    into your `mods` folder.
 3. Launch the game and join Hypixel.
 
@@ -36,9 +36,9 @@ repository.
 
 | | |
 |---|---|
-| Minecraft | 26.2 |
-| Fabric Loader | 0.19.5+ |
-| Fabric API | 0.161.0+26.2 |
+| Minecraft | 26.3 |
+| Fabric Loader | 0.20.1+ |
+| Fabric API | 0.169.4+26.3 |
 | Other mods | None. SkyHanni, NEU and SBA are **not** needed. |
 
 Client-side only — it does nothing on a server and nothing outside Hypixel
@@ -175,7 +175,7 @@ automates anything; it only watches your own right-click and reads chat.
 
 ## Building from source
 
-Minecraft 26.2 needs **Java 25**, and Fabric Loom requires Gradle itself to run
+Minecraft 26.3 needs **Java 25**, and Fabric Loom requires Gradle itself to run
 on it. The build declares a Java 25 toolchain and `settings.gradle` includes the
 foojay resolver, but the Gradle daemon still has to start on a JDK 25:
 
@@ -185,7 +185,7 @@ JAVA_HOME=/path/to/jdk-25 ./gradlew build
 
 | Task | Does |
 |---|---|
-| `./gradlew build` | Builds `build/libs/skycasino-1.1.0.jar` |
+| `./gradlew build` | Builds `build/libs/skycasino-1.2.0.jar` |
 | `./gradlew test` | JUnit tests for the pure logic in `src/main` |
 | `./gradlew runClient` | Launches a dev client |
 | `./gradlew runClientGameTest` | Automated client checks, with screenshots |

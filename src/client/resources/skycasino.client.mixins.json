@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "skycasino.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ClientPacketListenerMixin",
+		"GuiRenderStateAccessor",
+		"MultiPlayerGameModeMixin",
+		"ScreenMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

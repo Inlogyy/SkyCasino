@@ -74,7 +74,7 @@ java {
 	sourceCompatibility = JavaVersion.VERSION_25
 	targetCompatibility = JavaVersion.VERSION_25
 
-	// Minecraft 26.2 needs Java 25. Declaring the toolchain lets Gradle fetch a
+	// Minecraft 26.3 needs Java 25. Declaring the toolchain lets Gradle fetch a
 	// JDK 25 itself (via the foojay resolver in settings.gradle) even when the
 	// JDK running Gradle is older.
 	toolchain {

@@ -1,0 +1,26 @@
+{
+	"wheel.start": {
+		"sounds": [{ "name": "minecraft:entity.player.attack.sweep", "type": "event" }]
+	},
+	"wheel.tick": {
+		"sounds": [{ "name": "minecraft:block.note_block.hat", "type": "event" }]
+	},
+	"wheel.slowdown": {
+		"sounds": [{ "name": "minecraft:block.beacon.deactivate", "type": "event" }]
+	},
+	"wheel.stop": {
+		"sounds": [{ "name": "minecraft:block.lever.click", "type": "event" }]
+	},
+	"reveal.normal": {
+		"sounds": [{ "name": "minecraft:entity.player.levelup", "type": "event" }]
+	},
+	"reveal.rare": {
+		"sounds": [{ "name": "minecraft:ui.toast.challenge_complete", "type": "event" }]
+	},
+	"reveal.jackpot": {
+		"sounds": [{ "name": "minecraft:item.totem.use", "type": "event" }]
+	},
+	"reveal.sparkle": {
+		"sounds": [{ "name": "minecraft:entity.firework_rocket.twinkle", "type": "event" }]
+	}
+}

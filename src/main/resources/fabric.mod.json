@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "skycasino",
+	"version": "${version}",
+	"name": "SkyCasino",
+	"description": "Client-side slot machine and prize wheel for Hypixel SkyBlock: Archfiend Dice rolls and Jerry Box openings. Purely visual - Hypixel decides every result.",
+	"authors": [
+		"Inlogyy"
+	],
+	"license": "MIT",
+	"icon": "assets/skycasino/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"skycasino.core.SkyCasinoClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "skycasino.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
