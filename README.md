@@ -27,7 +27,7 @@ repository.
 
 1. Install [Fabric Loader](https://fabricmc.net/use/installer) 0.20.1+ for
    Minecraft 26.3.
-2. Drop **`skycasino-1.2.0.jar`** and
+2. Drop **`skycasino-1.1.1.jar`** and
    [Fabric API](https://modrinth.com/mod/fabric-api) (`0.169.4+26.3` or later)
    into your `mods` folder.
 3. Launch the game and join Hypixel.
@@ -185,7 +185,7 @@ JAVA_HOME=/path/to/jdk-25 ./gradlew build
 
 | Task | Does |
 |---|---|
-| `./gradlew build` | Builds `build/libs/skycasino-1.2.0.jar` |
+| `./gradlew build` | Builds `build/libs/skycasino-1.1.1.jar` |
 | `./gradlew test` | JUnit tests for the pure logic in `src/main` |
 | `./gradlew runClient` | Launches a dev client |
 | `./gradlew runClientGameTest` | Automated client checks, with screenshots |
